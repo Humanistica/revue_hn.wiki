@@ -1,0 +1,1 @@
+Vous pouvez télécharger ici le fichier du style CSL de la revue *Humanités numériques*, à utiliser par exemple dans Zotero.
